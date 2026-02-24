@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="secciones.css">
+</head>
+<body>
+    <header id="cabecera">
+        <h1>JORDAN</h1>
+    </header>
+    
+    <nav id="menu">
+        <ul>
+            <li><a href="index.html">INICIO</a></li>
+            <li><a href="#">COLECCIÓN </a>
+                <ul> 
+                    <li><a href="hombre.html">Hombre</a></li>
+                    <li><a href="mujer.html">Mujer</a></li>
+                    <li><a href="ninos.html">Niños</a></li>
+                    <li><a href="zapatillas.html">Zapatillas</a></li>
+                </ul>
+            </li>
+            <li><a href="lanzamientos.html">LANZAMIENTOS</a></li>
+            <li><a href="contacto.html">CONTACTO</a></li>
+        </ul>
+    </nav>
+
+    <div id="contenido">
+        <h2>ATENCIÓN AL CLIENTE</h2>
+        <form action="#" method="post">
+            
+            <p>
+                Nombre:<br>
+                <input type="text" name="nombre" class="campo-form" placeholder="Tu nombre completo">
+            </p>
+            <p>
+                Email:<br>
+                <input type="text" name="email" class="campo-form" placeholder="email@ejemplo.com">
+            </p>
+
+            <p>
+                Motivo de consulta:<br>
+                <select name="motivo" class="campo-form">
+                    <option>Devolución / Cambio</option>
+                    <option>Información General</option>
+                    <option>Reclamaciones</option>
+                </select>
+            </p>
+
+            <p>
+                Preferencia de contacto:<br>
+                <input type="radio" name="via" value="email"> Email
+                <input type="radio" name="via" value="tlf"> Teléfono
+                <input type="radio" name="via" value="sms"> SMS
+            </p>
+
+            <p>
+                Intereses: <br>
+                <input type="checkbox" name="interes1" value="basket"> Basketball<br>
+                <input type="checkbox" name="interes2" value="moda"> Moda<br>
+                <input type="checkbox" name="interes3" value="ofertas"> Recibir Ofertas
+            </p>
+
+            <p>
+                Mensaje:<br>
+                <textarea name="msg" class="campo-form" rows="5" placeholder="Escribe aquí tu consulta..."></textarea>
+            </p>
+
+            <p align="center">
+                <input type="submit" value="ENVIAR" class="btn-enviar">
+                <input type="reset" value="BORRAR" class="btn-borrar">
+            </p>
+            
+        </form>
+    </div>
+
+    <footer class="pie">
+        <p>Proyecto Final LM</p>
+        <p><a href="mapa.html">Mapa Web</a>
+        <p></p>  
+        <a href="legal.html">Aviso Legal</a></p>
+    </footer>
+
+
+</body>
+</html>
+

@@ -1,0 +1,134 @@
+
+body 
+{
+    background-color: #000000;
+    color: #ffffff; 
+}
+
+
+#cabecera 
+{
+    color: #ce1126; 
+    padding: 10px;
+    text-align: center;
+}
+
+#menu 
+{
+    background-color: #111; 
+    position: relative;
+    z-index: 1000;
+    text-align: center;
+}
+
+
+#menu > ul 
+{ 
+    list-style-type: none; 
+    display: flex;             
+    justify-content: center;  
+    flex-wrap: wrap;          
+}
+
+#menu > ul > li 
+{ 
+    position: relative; 
+}
+
+#menu a 
+{
+    display: block;
+    padding: 15px 25px;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#menu a:hover 
+{
+    background-color: #ce1126; 
+    color: white;
+}
+
+#menu ul ul 
+{
+    display: none;
+    position: absolute;
+    background-color: #242424;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+
+#menu ul ul li
+{ 
+    display: block; 
+    border-bottom: 1px solid #333; 
+    border-top: 1px solid #444;
+}
+
+#menu li:hover > ul 
+{ 
+    display: block; 
+}
+
+.pie 
+{
+    background-color: #111;
+    color: #888;
+    text-align: center;
+    padding: 30px;
+    margin-top: 50px;
+}
+
+
+.pie a 
+{ 
+    color: #ce1126; 
+    text-decoration: none; 
+}
+
+
+
+@media (max-width: 1300px) 
+{
+    #contenido 
+    {
+        width: 95%; 
+        margin: 10px auto;
+    }
+}
+
+
+@media (max-width: 600px) {
+    
+    #menu > ul 
+    {
+        flex-direction: column;
+    }
+    
+    #menu > ul > li 
+    {
+        width: 100%;
+        border-bottom: 1px solid #333;
+    }
+
+    .fila 
+    {
+        flex-direction: column;
+    }
+
+    .cinta img 
+    {
+        height: 250px;
+    }
+
+    #menu ul ul 
+    {
+        position: static; 
+    }
+    
+}
+
+

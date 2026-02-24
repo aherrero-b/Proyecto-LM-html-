@@ -1,0 +1,100 @@
+
+.contenedor-slider
+{ 
+    width: 100%; 
+    max-width: 1200px; 
+    margin: 0 auto; 
+    overflow: hidden; 
+}
+
+.cinta 
+{ 
+    display: flex; 
+    width: 600%; 
+    animation: slide 25s infinite ease-in-out; 
+}
+
+.cinta img 
+{ 
+    width: 17%; 
+    height: 500px; 
+    object-fit: cover; 
+}
+
+@keyframes slide 
+{
+    0% { margin-left: 0; } 
+    15% { margin-left: 0; }
+    20% { margin-left: -100%; } 
+    35% { margin-left: -100%; }
+    40% { margin-left: -200%; } 
+    55% { margin-left: -200%; }
+    60% { margin-left: -300%; } 
+    75% { margin-left: -300%; }
+    80% { margin-left: -400%; } 
+    95% { margin-left: -400%; }
+    100% { margin-left: -500%; }
+}
+
+.hero-text 
+{
+    text-align: center; 
+    max-width: 800px;   
+    margin: 40px auto; 
+    padding: 0 20px;
+}
+
+
+.hero-text h2 
+{
+    color: #ce1126;    
+
+}
+.grid-categorias 
+{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1200px;
+    padding: 0 20px;
+    flex-wrap: wrap;
+    margin: 0 auto 50px auto; 
+}
+
+.tarjeta
+{
+    min-width: 250px;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #333;
+}
+
+.tarjeta img 
+{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+.tarjeta:hover 
+{
+    border-color: #ce1126;
+}
+
+.titulo-cat 
+{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: rgba(206, 17, 38, 0.9); 
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+
+
+
